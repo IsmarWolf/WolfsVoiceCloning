@@ -116,7 +116,7 @@ Para refazer as figuras: `pip install matplotlib numpy` e `python docs/make_figu
 
 ## Licenças
 
-Chatterbox (MIT), RVC (MIT), faster-whisper (MIT). GPT-SoVITS e F5-TTS são opcionais e o app não instala. Detalhes em `02_TRAINING_GUIDE.md`. Clone apenas a sua própria voz, ou a de quem autorizou.
+Código deste repositório: [PolyForm Noncommercial 1.0.0](LICENSE.md), livre para uso não comercial; venda ou uso comercial não é permitido sem autorização. Dependências: Chatterbox (MIT), RVC (MIT), faster-whisper (MIT). GPT-SoVITS e F5-TTS são opcionais e o app não instala. Detalhes em `02_TRAINING_GUIDE.md`. Clone apenas a sua própria voz, ou a de quem autorizou.
 
 ---
 
